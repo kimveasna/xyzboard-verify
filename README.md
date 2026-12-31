@@ -3,9 +3,6 @@
 This page says how to make sure that an xyzBoard installer you downloaded is the one the project
 published, whoever gave you the file.
 
-> **No installer has been published with a signature yet.** This notice will be removed once the
-> first one has been published and checked.
-
 ## What a genuine installer is signed as
 
 ```
